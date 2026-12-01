@@ -1,5 +1,5 @@
 # Forzy — Monitoramento e Manutenção Preditiva de Motores Elétricos
-> 🎥 **Vídeo de Defesa (Sprint 4):** [Assistir no YouTube (Não Listado)](https://youtu.be/SEU_LINK_AQUI)
+> 🎥 **Vídeo de Defesa (Sprint 4):** [Assistir no YouTube (Não Listado)](https://youtu.be/13Sh6_-JByo?si=QmYkzb_RKlIV7e3o)
 
 Sistema web para **acompanhamento on-line** de motores elétricos industriais, com dashboards
 atualizados, detecção de estados de falha, previsão de manutenção e um agente de IA que responde
